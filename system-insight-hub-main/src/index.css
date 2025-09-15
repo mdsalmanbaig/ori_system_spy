@@ -1,0 +1,236 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* System Insight Hub - Advanced Hardware Monitoring Design System */
+
+@layer base {
+  :root {
+    /* Dark tech theme with electric accents */
+    --background: 220 13% 9%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 13% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 13% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Electric blue primary */
+    --primary: 217 91% 60%;
+    --primary-foreground: 220 13% 9%;
+    --primary-glow: 217 91% 70%;
+
+    /* Subtle secondary */
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 13% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 142 76% 36%;
+    --accent-foreground: 210 40% 98%;
+
+    /* Warning and error colors */
+    --warning: 38 92% 50%;
+    --warning-foreground: 220 13% 9%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 13% 20%;
+    --input: 220 13% 15%;
+    --ring: 217 91% 60%;
+
+    /* System status colors */
+    --cpu-color: 217 91% 60%;
+    --gpu-color: 142 76% 36%;
+    --ram-color: 271 81% 56%;
+    --storage-color: 38 92% 50%;
+    --network-color: 0 84% 60%;
+    --temp-color: 14 100% 57%;
+
+    /* Gradients for advanced styling */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(217 91% 70%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 46%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 50%), hsl(38 92% 60%));
+    --gradient-danger: linear-gradient(135deg, hsl(0 84% 60%), hsl(0 84% 70%));
+    --gradient-tech: linear-gradient(135deg, hsl(220 13% 11%), hsl(220 13% 15%));
+
+    /* Shadows and glows */
+    --shadow-tech: 0 4px 20px hsl(220 13% 5% / 0.5);
+    --shadow-glow: 0 0 20px hsl(217 91% 60% / 0.3);
+    --shadow-card: 0 2px 10px hsl(220 13% 5% / 0.8);
+
+    /* Animation properties */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --animation-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* System specific colors */
+    --cpu: 220 70% 60%;
+    --cpu-foreground: 220 15% 95%;
+    --gpu: 280 70% 60%;
+    --gpu-foreground: 280 15% 95%;
+    --ram: 140 70% 60%;
+    --ram-foreground: 140 15% 95%;
+    --network: 200 70% 60%;
+    --network-foreground: 200 15% 95%;
+    --storage: 40 70% 60%;
+    --storage-foreground: 40 15% 95%;
+    --audio: 320 70% 60%;
+    --audio-foreground: 320 15% 95%;
+
+    /* Security & Threat colors - Enhanced Glossy */
+    --security: 240 25% 15%;
+    --security-foreground: 240 15% 95%;
+    --security-muted: 240 10% 60%;
+    --security-card: 240 20% 12%;
+    --security-border: 240 20% 25%;
+    --security-background: 240 25% 8%;
+    --security-accent: 210 100% 60%;
+    --security-accent-foreground: 210 15% 95%;
+
+    --threat-critical: 0 85% 60%;
+    --threat-critical-foreground: 0 15% 95%;
+    --threat-high: 15 85% 60%;
+    --threat-high-foreground: 15 15% 95%;
+    --threat-medium: 45 85% 60%;
+    --threat-medium-foreground: 45 15% 95%;
+    --threat-low: 120 50% 60%;
+    --threat-low-foreground: 120 15% 95%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 355 100% 97%;
+    
+    /* Glossy Effects */
+    --glass-bg: 222 84% 4% / 0.6;
+    --glass-border: 217 32% 17% / 0.8;
+    --glass-highlight: 210 40% 98% / 0.1;
+    --glow-primary: 217 91% 60% / 0.5;
+    --glow-danger: 0 84% 60% / 0.5;
+    --glow-success: 142 76% 36% / 0.5;
+    
+    /* Live indicators */
+    --live-pulse: 142 76% 36%;
+    --live-warning: 48 96% 53%;
+    --live-critical: 0 84% 60%;
+    
+    /* Enhanced shadows and effects */
+    --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    --shadow-glow-primary: 0 0 20px hsl(217 91% 60% / 0.5);
+    --shadow-glow-danger: 0 0 20px hsl(0 84% 60% / 0.5);
+    --shadow-glow-success: 0 0 20px hsl(142 76% 36% / 0.5);
+    --backdrop-blur: blur(10px);
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* Advanced Animations */
+  .animate-gradient-shift {
+    animation: gradient-shift 3s ease-in-out infinite;
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .animate-float-reverse {
+    animation: float-reverse 3s ease-in-out infinite;
+  }
+  
+  .animate-glow-pulse {
+    animation: glow-pulse 2s ease-in-out infinite;
+  }
+  
+  /* Scroll animations */
+  .animate-fade-in-up {
+    animation: fade-in-up 0.6s ease-out;
+  }
+  
+  .animate-fade-in-left {
+    animation: fade-in-left 0.6s ease-out;
+  }
+  
+  .animate-fade-in-right {
+    animation: fade-in-right 0.6s ease-out;
+  }
+  
+  /* Hover effects */
+  .hover-glow {
+    transition: all 0.3s ease;
+  }
+  
+  .hover-glow:hover {
+    box-shadow: 0 0 30px hsl(var(--security-accent) / 0.5);
+    transform: translateY(-2px);
+  }
+  
+  /* Text effects */
+  .text-glow {
+    text-shadow: 0 0 20px hsl(var(--security-accent) / 0.5);
+  }
+}
